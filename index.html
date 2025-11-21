@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hoja de Vida — Nicolas Aparicio</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/foto.png" alt="Avatar" class="avatar">
+        <div>
+          <h1>Nicolas <strong>Aparicio</strong></h1>
+          <p class="job-title">Diseñador(a) Frontend · Desarrollador(a) Web</p>
+        </div>
+      </div>
+<a href="studies page.html" class="btn">Ver estudios</a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#about">Sobre mí</a></li>
+          <li><a href="#experience">Experiencia</a></li>
+          <li><a href="#education">Formación</a></li>
+          <li><a href="#skills">Habilidades</a></li>
+          <li><a href="#portfolio">Portafolio</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- Sección: Sobre mí -->
+    <section id="about" class="card">
+      <h2>Sobre mí</h2>
+      <p><em>Profesional</em> creativo con experiencia en <strong>desarrollo front-end</strong>, diseño de interfaces y creación de experiencias digitales accesibles.</p>
+
+      <div class="contact-grid">
+        <div>
+          <h3>Detalles personales</h3>
+          <table class="info-table">
+            <tr><th>Teléfono</th><td>+57 300 000 0000</td></tr>
+            <tr><th>Correo</th><td><a href="mailto:correo@ejemplo.com">correo@ejemplo.com</a></td></tr>
+            <tr><th>Ubicación</th><td>Bogotá, Colombia</td></tr>
+          </table>
+        </div>
+
+        <div>
+          <h3>Descargar</h3>
+          <p><a class="btn" href="assets/cv.pdf" download>Descargar CV (PDF)</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección: Experiencia -->
+    <section id="experience" class="card">
+      <h2>Experiencia laboral</h2>
+
+      <article class="job">
+        <h3>Desarrollador Frontend — Empresa Ejemplo</h3>
+        <p class="meta">2022 — Actualidad</p>
+        <ul>
+          <li>Construcción de componentes con HTML/CSS/JS.</li>
+          <li>Optimización de velocidad del sitio.</li>
+          <li>Trabajo con metodologías ágiles.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Formación -->
+    <section id="education" class="card">
+      <h2>Formación académica</h2>
+      <table class="education-table">
+        <tr><th>Año</th><th>Título</th><th>Institución</th></tr>
+        <tr><td>2016 - 2020</td><td>Diseño Gráfico</td><td>Universidad XYZ</td></tr>
+      </table>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="card">
+      <h2>Habilidades</h2>
+
+      <div class="skills-grid">
+        <div class="skill">
+          <h4>HTML & CSS</h4>
+          <div class="bar"><div class="fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>JavaScript</h4>
+          <div class="bar"><div class="fill" style="width:80%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portafolio -->
+    <section id="portfolio" class="card">
+      <h2>Portafolio</h2>
+      <div class="gallery">
+        <img src="assets/project1.jpg" alt="Proyecto 1">
+        <img src="assets/project2.jpg" alt="Proyecto 2">
+        <img src="assets/project3.jpg" alt="Proyecto 3">
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="card">
+      <h2>Contacto</h2>
+      <form id="contactForm">
+        <div class="form-row">
+          <label>Nombre</label>
+          <input id="name" required>
+        </div>
+        <div class="form-row">
+          <label>Correo</label>
+          <input id="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label>Mensaje</label>
+          <textarea id="message" required></textarea>
+        </div>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Nombre Apellido — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
